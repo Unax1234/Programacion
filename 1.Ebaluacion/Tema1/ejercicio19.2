@@ -1,0 +1,50 @@
+Algoritmo Ejercicio19
+    Definir numero Como Entero
+	
+    Escribir "Introduce un número:"
+    Leer numero
+	
+    Si EsPrimo(numero) Entonces
+        Escribir "El número es primo"
+    SiNo
+        Escribir "El número no es primo"
+    FinSi
+FinAlgoritmo
+
+
+Funcion resultado <- EsPrimo(numero)
+    Definir i Como Entero
+	
+    resultado <- Verdadero
+	
+    Si numero < 2 Entonces
+        resultado <- Falso
+    SiNo
+        Para i <- 2 Hasta numero - 1 Hacer
+            Si EsDivisible(numero, i) Entonces
+                resultado <- Falso
+            FinSi
+        FinPara
+    FinSi
+FinFuncion
+
+
+Funcion resultado <- EsDivisible(numero, divisor)
+    Definir resto Como Entero
+	
+    resto <- numero
+	
+    Mientras resto >= divisor Hacer
+        resto <- resto - divisor
+    FinMientras
+	
+    Si resto = 0 Entonces
+        resultado <- Verdadero
+    SiNo
+        resultado <- Falso
+    FinSi
+FinFuncion
+
+
+	
+

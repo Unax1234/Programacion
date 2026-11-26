@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Practica6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/1.Ebaluacion/Tema2/Practica6/ejercicio3_UnaxOrcajo.zip!/" />
+      <root url="jar://$PROJECT_DIR$/1.Ebaluacion/Tema2/Practica6/ejercicio2_UnaxOrcajo.zip!/" />
+      <root url="jar://$PROJECT_DIR$/1.Ebaluacion/Tema2/Practica6/Ejercicio1_UnaxOrcajo.zip!/" />
+      <root url="jar://$PROJECT_DIR$/1.Ebaluacion/Tema2/Practica6/ejercicio2_mejorado_UnaxOrcajo.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
