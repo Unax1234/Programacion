@@ -31,8 +31,9 @@ public class Main {
         LocalDate dateHoy=LocalDate.now();
 
         for ( int i = 0; i <cola1.size() ; i++) {
-            Period period=Period.between(cola1.,dateHoy);
+            Period period=Period.between(cola1,dateHoy);
             System.out.println("El resultado es :"+period.getYears()+period.getMonths()+period.getDays());
+            if(fecha.isBefore(LocalDate.now()))
 
 
 
